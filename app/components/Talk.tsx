@@ -40,9 +40,10 @@ export default function Talk() {
         </h2>
 
         <p className="text-base md:text-xl text-ink-700 max-w-2xl text-pretty leading-relaxed mb-16">
-          Looking for a founding engineer, technical PM, project lead, or
-          customer-facing builder. Based in Mangalore — open across APAC,
-          GCC, and remote worldwide.
+          Looking for a Forward Deployed Engineer, technical PM, or
+          customer-success lead — someone who takes products from client
+          requirements to production. Based in Mangaluru, India — open to
+          relocation with sponsorship, or remote worldwide.
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-ink-300/40 border border-ink-300/40">
