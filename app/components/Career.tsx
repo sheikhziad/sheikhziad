@@ -15,27 +15,35 @@
 const roles = [
   {
     lead: 'Now',
-    sub: 'Since Dec 2025',
-    title: 'Founding Product Engineer',
-    org: 'Stealth Startup · Singapore',
+    sub: 'Since Sep 2026 · Hybrid',
+    title: 'Cloud Engineer',
+    org: 'NTT DATA · Mangaluru',
     body:
-      'AI-assisted landing pages, frontend systems, and brand identity for an early-stage product. Claude Code + Next.js + Remotion.',
+      "Leading development of a customer project within NTT DATA's Google Cloud practice. Certified in Gemini Enterprise Deployment and Agent Development.",
+  },
+  {
+    lead: '9 mos',
+    sub: 'Dec 2025 → Aug 2026 · Remote',
+    title: 'Founding Engineer',
+    org: 'Stealth AI Startup · Singapore',
+    body:
+      'Early engineer on a pre-launch AI product — a context layer for AI agents. Built AI-assisted frontend systems, onboarding flows, the website and docs with Claude Code (subagents, Skills). Owned debugging, testing, launch coordination, and the brand: logo, identity, demos, and Remotion videos.',
   },
   {
     lead: '3 mos',
-    sub: 'Nov 2025 → Jan 2026 · Project-based',
+    sub: 'Nov 2025 → Jan 2026 · Part-time',
     title: 'Technical Project Consultant',
     org: 'RapidDev · Boston',
     body:
-      'Concurrent with Stealth. Shipped reusable low-code templates and rapid MVPs consumed by startup teams and the wider community.',
+      'Concurrent with Stealth. Bridged client requirements and delivery on FlutterFlow and Lovable projects, from design through deployment. Built marketplace templates for the official Lovable platform, used by the wider community.',
   },
   {
     lead: '2 yrs',
-    sub: 'Jan 2024 → Dec 2025',
+    sub: 'Jan 2024 → Oct 2025',
     title: 'Mobile App Developer',
     org: 'Jafton · US · Remote',
     body:
-      'Led end-to-end delivery of cross-platform apps for US clients across marketplace, dating, recruitment, and fintech. 100% on-time delivery.',
+      'Led end-to-end delivery of four cross-platform apps for international clients: requirements, Jira, builds, deploys, and feedback calls. Main liaison between clients, engineering, design, and QA. 100% on-time delivery.',
   },
   {
     lead: '1.5 yrs',
@@ -43,7 +51,7 @@ const roles = [
     title: 'Cloud Explorer → Cloud Associate & Team Lead',
     org: 'Niveus · Mangalore',
     body:
-      'Started as Cloud Explorer; promoted to Cloud Associate after 6 months. Pioneered FlutterFlow at the consultancy, mentored juniors, and contributed to apps reaching 5M+ users. Star of the Month ×2.',
+      'Started as Cloud Explorer; promoted to Cloud Associate after 6 months. Pioneered FlutterFlow at the consultancy, mentored juniors, and was a key developer on a banking app reaching 5M+ downloads. Star of the Month ×2 (Dec 2022, Nov 2023).',
   },
 ];
 
@@ -143,6 +151,19 @@ export default function Career() {
             </div>
             <div className="flex-1" />
           </div>
+        </div>
+
+        <div className="mt-16 md:mt-24 grid gap-3 md:grid-cols-2 font-mono text-[10px] md:text-xs text-ink-600 leading-relaxed">
+          <p>
+            <span style={{ color: peach }}>Earlier · </span>
+            Web Developer (Django), Cognitive Solution, 2021 · Web Development
+            Intern, First Kampus, 2021
+          </p>
+          <p>
+            <span style={{ color: peach }}>Education · </span>
+            B.E. Computer Science &amp; Engineering, P.A. College of
+            Engineering, Mangalore, 2018–22
+          </p>
         </div>
       </div>
     </section>

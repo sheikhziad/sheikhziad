@@ -15,7 +15,7 @@ const verbs = [
     label: 'Build',
     n: '01',
     body: 'Apps shipped across mobile, web, and MVP.',
-    proof: 'Claude Code · Next.js · FlutterFlow · Supabase',
+    proof: 'Claude Code · Google Cloud · Gemini Enterprise · FlutterFlow',
   },
   {
     label: 'Coordinate',
@@ -27,13 +27,13 @@ const verbs = [
     label: 'Support',
     n: '03',
     body: 'Products serving 5M+ users. Trusted by clients across 4 countries.',
-    proof: 'Star of the Month ×2 at Niveus',
+    proof: 'Star of the Month ×2 at Niveus (2022, 2023)',
   },
   {
     label: 'Lead',
     n: '04',
     body: 'Mentored juniors. Led knowledge-sharing sessions.',
-    proof: '“Grows the people around him.” — PM, 2025',
+    proof: '“His approach became the benchmark.” — Product Manager',
   },
 ];
 

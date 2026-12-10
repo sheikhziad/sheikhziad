@@ -22,7 +22,7 @@ export default function Arrival() {
       <div className="flex items-center justify-between text-xs md:text-sm font-mono text-ink-600 uppercase tracking-widest">
         <span className="flex items-center gap-2">
           <span className="w-1.5 h-1.5 rounded-full bg-neon-cyan animate-pulse" />
-          Working globally
+          India · Open to relocation or remote
         </span>
         <span className="hidden md:block">Sheikh Ziad Ahmed · 2026</span>
       </div>
@@ -30,7 +30,7 @@ export default function Arrival() {
       {/* Center: big statement */}
       <div className="max-w-5xl">
         <p className="font-mono text-xs md:text-sm text-neon-cyan uppercase tracking-[0.3em] mb-6 md:mb-10">
-          Founding Engineer · Project Lead · Customer-facing builder
+          Customer-facing engineer · Project lead · Google Cloud certified
         </p>
         <h1 className="font-display text-[clamp(2.5rem,9vw,8rem)] leading-[0.95] tracking-tightest text-ink-900 text-balance">
           I build apps.
@@ -42,14 +42,27 @@ export default function Arrival() {
           </span>
         </h1>
         <p className="mt-8 md:mt-12 max-w-2xl text-base md:text-xl text-ink-700 text-pretty leading-relaxed">
-          3+ years across solo agencies to enterprise. 5M+ users reached.
-          Currently a Founding Product Engineer (Singapore) and Technical
-          Project Consultant (Boston). Open to the next level —{' '}
+          4+ years taking products from client requirements to live
+          production, from solo agencies to enterprise. 5M+ users reached.
+          Currently a Cloud Engineer at NTT DATA, delivering AI on Google
+          Cloud. Open to{' '}
           <span className="text-ink-900">
-            founding engineer, technical PM, or customer-success roles
+            Forward Deployed Engineer, technical PM, or customer-success roles
           </span>
           .
         </p>
+        <ul className="mt-6 flex flex-wrap gap-2 font-mono text-[10px] md:text-xs text-ink-700">
+          {[
+            'Google Cloud · Gemini Enterprise Deployment',
+            'Google Cloud · Gemini Enterprise Agent Development',
+            'Google Cloud Professional Cloud Developer',
+            'FlutterFlow Enterprise Expert 2026',
+          ].map((c) => (
+            <li key={c} className="border border-neon-cyan/30 rounded-full px-3 py-1">
+              {c}
+            </li>
+          ))}
+        </ul>
       </div>
 
       {/* Bottom: scroll cue + status */}
@@ -63,6 +76,9 @@ export default function Arrival() {
           </span>
           <span>
             <span className="text-ink-900">100%</span> delivery @ Jafton
+          </span>
+          <span>
+            <span className="text-ink-900">4×</span> certified
           </span>
         </div>
         <div className="flex items-center gap-3 text-xs md:text-sm font-mono text-ink-600 uppercase tracking-widest">

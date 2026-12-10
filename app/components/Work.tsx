@@ -27,10 +27,10 @@ const projects = [
     id: 'fintech',
     variant: 'fintech' as const,
     accent: '#caff33',
-    eyebrow: '5M+ users · enterprise fintech',
-    title: 'Fortune 500 financial services app',
+    eyebrow: '5M+ downloads · enterprise fintech',
+    title: 'Fortune Global 500 financial services app',
     body:
-      'Contributed to frontend implementation on a financial investment app reaching 5M+ users. Worked alongside enterprise backend teams integrating secured client APIs under tight delivery schedules.',
+      'Key developer on a banking and investment app for a Fortune Global 500 financial group, reaching 5M+ downloads. Worked alongside enterprise backend teams integrating secured client APIs, and tested complete user flows end to end.',
     role: 'Niveus · 2022–24',
     stack: 'Flutter · FlutterFlow',
   },
@@ -72,10 +72,10 @@ const projects = [
     variant: 'ai-launch' as const,
     accent: '#00f0ff',
     eyebrow: 'Stealth Singapore · founding role',
-    title: 'AI-assisted startup launch workflows',
+    title: 'A context layer for AI agents',
     body:
-      'Built landing pages, branding, launch visuals, and demo workflows. Produced product demos in Remotion. Experimented with Hyperframes automation in Claude Code.',
-    role: 'Founding Product Engineer · 2025–present',
+      'Early engineer on a pre-launch AI product. Built AI-assisted frontend systems, onboarding flows, the website and documentation with Claude Code (subagents, Skills). Created the logo, visual identity, demo recordings, and Remotion launch videos.',
+    role: 'Founding Engineer · 2025–26',
     stack: 'Claude Code · Next.js · Remotion · Figma',
   },
 ];

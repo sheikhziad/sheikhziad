@@ -24,12 +24,12 @@ const mono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: 'Sheikh Ziad Ahmed — Builds apps. Leads delivery. Ships things.',
   description:
-    'AI-native product builder & technical project lead. 3+ years shipping apps from solo agencies to enterprise — 5M+ users reached. Open to founding engineer, technical PM, and customer-success roles.',
+    'Customer-facing software engineer and project lead, Google Cloud certified. 4+ years shipping apps from solo agencies to enterprise — 5M+ users reached. Open to Forward Deployed Engineer, technical PM, and customer-success roles.',
   metadataBase: new URL('https://sheikhziad.github.io'),
   openGraph: {
     title: 'Sheikh Ziad Ahmed',
     description:
-      'Builds apps. Leads delivery. Ships things. 3+ years across startup → enterprise.',
+      'Builds apps. Leads delivery. Ships things. 4+ years across startup → enterprise. Google Cloud certified.',
     type: 'website',
   },
   twitter: { card: 'summary_large_image' },
